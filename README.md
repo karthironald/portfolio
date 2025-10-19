@@ -21,7 +21,7 @@ A multi-channel order and task management SaaS for Indian online sellers (Amazon
 
 ---
 
-### 📊 [KwickMetrics (Contribution)](projects/kwickmetrics-contribution.md)
+### 📊 [KwickMetrics (Contribution)](projects/kwickmetrics-overview.md)
 Analytics SaaS for Amazon sellers — I led product definition, roadmap, and data optimization.  
 **Highlights:** Reduced reporting latency, defined growth metrics, aligned feature KPIs.
 
